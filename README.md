@@ -10,3 +10,5 @@ https://courses.mooc.fi/org/uh-cs/courses/devops-with-kubernetes-2026
 [1.3](https://github.com/minervaana/KubernetesSubmissions/tree/main/1.3)
 <br>
 [1.4](https://github.com/minervaana/KubernetesSubmissions/tree/main/1.4)
+<br>
+[1.5](https://github.com/minervaana/KubernetesSubmissions/tree/main/1.5)
