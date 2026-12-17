@@ -1,0 +1,22 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: pingpong
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: pingpong
+  template:
+    metadata:
+      labels:
+        app: pingpong
+    spec:
+      containers:
+        - name: log-output
+          image: mirvaana/pingpong:1.1
+          ports: 
+            - containerPort: 3000
+          env:
+            - name: PORT
+              value: "3000"
